@@ -15,7 +15,7 @@ void main() {
   barbell.addPlate(Plate(20), toLeft: true);
 
   print('\n4. Конвертация валют');
-  print('100 USD = ${CurrencyConverter.convert(100, 92.0)} RUB');
+  print('100 USD = ${CurrencyConverter.convert(100, 75.0)} RUB');
 
   print('\n5. Гараж');
   var myGarage = Garage<Car>();
